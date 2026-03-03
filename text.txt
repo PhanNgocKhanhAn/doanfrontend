@@ -1,0 +1,49 @@
+src/app
+├── core
+│   ├── navbar
+│   ├── footer
+│   ├── guards
+│   │   ├── auth.guard.ts
+│   │   ├── admin.guard.ts
+│   ├── interceptors
+│
+├── auth
+│   ├── login
+│   ├── register
+│   ├── forgot-password
+│   ├── reset-password
+│   ├── auth.service.ts
+│
+├── models
+│   ├── user.model.ts
+│   ├── product.model.ts
+│   ├── category.model.ts
+│   ├── cart.model.ts
+│   ├── order.model.ts
+│
+├── services
+│   ├── product.service.ts
+│   ├── category.service.ts
+│   ├── cart.service.ts
+│   ├── order.service.ts
+│   ├── user.service.ts
+│
+├── pages        👤 FRONT-END (KHÁCH)
+│   ├── home
+│   ├── products
+│   ├── product-detail
+│   ├── cart
+│   ├── checkout
+│   ├── profile
+│   ├── my-orders
+│   ├── order-detail
+│
+├── admin        👑 ADMIN PANEL
+│   ├── dashboard
+│   ├── products
+│   ├── categories
+│   ├── orders
+│   ├── users
+│
+├── app.routes.ts
+└── app.component.ts

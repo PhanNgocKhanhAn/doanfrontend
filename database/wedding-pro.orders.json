@@ -1,0 +1,84 @@
+[{
+  "_id": {
+    "$oid": "696c03cea0e2ae7b9809fbc0"
+  },
+  "name": "TRAN TRIEU DUC",
+  "phone": "0903123456",
+  "weddingDate": "2026-01-16",
+  "note": "x",
+  "items": [
+    {
+      "name": "Gói Trang Trí Tiệc Cưới VIP",
+      "price": 20000000,
+      "quantity": 2,
+      "_id": {
+        "$oid": "696b41b1ed9aebe225d24256"
+      }
+    }
+  ],
+  "totalPrice": 40000000,
+  "status": "completed",
+  "createdAt": {
+    "$date": "2026-01-17T21:49:02.111Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-26T20:39:59.483Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69767e8e7b3856ce4dd4bcad"
+  },
+  "name": "TranTrieuDuc",
+  "phone": "0384503472",
+  "weddingDate": "2026-01-28",
+  "note": "ssss",
+  "items": [
+    {
+      "name": "Gói Trang Trí Tiệc Cưới VIP",
+      "price": 20000000,
+      "quantity": 1,
+      "_id": {
+        "$oid": "696b41b1ed9aebe225d24256"
+      }
+    }
+  ],
+  "totalPrice": 20000000,
+  "status": "shipping",
+  "createdAt": {
+    "$date": "2026-01-25T20:35:26.626Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-26T20:38:30.293Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6977aeba685c931ee5d05f93"
+  },
+  "name": "1",
+  "phone": "1",
+  "weddingDate": "2026-01-28",
+  "note": "1",
+  "items": [
+    {
+      "name": "Gói Trang Trí Tiệc Cưới VIP",
+      "price": 20000000,
+      "quantity": 1,
+      "_id": {
+        "$oid": "696b41b1ed9aebe225d24256"
+      }
+    }
+  ],
+  "totalPrice": 20000000,
+  "status": "completed",
+  "createdAt": {
+    "$date": "2026-01-26T18:13:14.507Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-26T20:39:55.670Z"
+  },
+  "__v": 0
+}]

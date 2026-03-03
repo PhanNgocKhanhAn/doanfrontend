@@ -1,0 +1,179 @@
+[{
+  "_id": {
+    "$oid": "696b41b1ed9aebe225d24256"
+  },
+  "name": "Gói Trang Trí Tiệc Cưới VIP",
+  "price": 20000000,
+  "description": "Trang trí hoa tươi toàn bộ sảnh tiệc",
+  "category": "Decor",
+  "image": "assets/images/sp.jpg",
+  "updatedAt": {
+    "$date": "2026-01-17T17:43:37.421Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "696bc8bae14c738e9dc9f2a3"
+  },
+  "name": "Túi xách LV",
+  "price": 30000000,
+  "description": "hsdhdkajjsnx",
+  "category": "Decor",
+  "image": "assets/images/sp.jpg",
+  "createdAt": {
+    "$date": "2026-01-17T17:36:58.845Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-17T17:43:27.980Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "696bdfa7fc99fc4dec4d04b8"
+  },
+  "name": "Gói Trang Trí Tiệc Cưới Luxury",
+  "price": 50000000,
+  "category": "Decor",
+  "description": "Trang trí toàn diện hoa tươi nhập khẩu, sân khấu 3D và hệ thống ánh sáng chuyên nghiệp.",
+  "image": "assets/images/sp.jpg",
+  "isAdmin": true
+},
+{
+  "_id": {
+    "$oid": "696bdfb9fc99fc4dec4d04ba"
+  },
+  "name": "Dịch Vụ Chụp Ảnh Cưới Pre-Wedding",
+  "price": 15000000,
+  "category": "Photo",
+  "description": "Chụp ảnh ngoại cảnh 2 ngày, bao gồm 2 album phóng lớn và toàn bộ file gốc.",
+  "image": "assets/images/sp.jpg",
+  "isAdmin": true
+},
+{
+  "_id": {
+    "$oid": "696bdfcdfc99fc4dec4d04bc"
+  },
+  "name": "Thực Đơn Tiệc Cưới Gold - 10 Món",
+  "price": 8000000,
+  "category": "Food",
+  "description": "Thực đơn bao gồm tôm hùm, súp bào ngư và các món đặc sản Á-Âu cao cấp.",
+  "image": "assets/images/sp.jpg",
+  "isAdmin": true
+},
+{
+  "_id": {
+    "$oid": "696bdfddfc99fc4dec4d04be"
+  },
+  "name": "Trang Trí Gia Tiên Truyền Thống",
+  "price": 7000000,
+  "category": "Decor",
+  "description": "Trang trí bàn thờ gia tiên, cổng hoa giấy và 12 ghế tiffany sang trọng.",
+  "image": "assets/images/sp.jpg",
+  "isAdmin": true
+},
+{
+  "_id": {
+    "$oid": "696be001fc99fc4dec4d04c0"
+  },
+  "name": "Quay Phim Phóng Sự Cưới 4K",
+  "price": 12000000,
+  "category": "Photo",
+  "description": "Ghi lại những khoảnh khắc xúc động với độ phân giải siêu nét và dựng phim highlight.",
+  "image": "assets/images/sp.jpg",
+  "isAdmin": true
+},
+{
+  "_id": {
+    "$oid": "696be011fc99fc4dec4d04c2"
+  },
+  "name": "Cho Thuê Váy Cưới Thiết Kế",
+  "price": 20000000,
+  "category": "Fashion",
+  "description": "Váy cưới dòng cao cấp đính đá swarovski, form dáng chuẩn quốc tế.",
+  "image": "assets/images/sp.jpg",
+  "isAdmin": true
+},
+{
+  "_id": {
+    "$oid": "696be023fc99fc4dec4d04c4"
+  },
+  "name": "Dịch Vụ Trang Điểm Cô Dâu Tận Nhà",
+  "price": 3500000,
+  "category": "Makeup",
+  "description": "Trang điểm phong cách Hàn Quốc, mỹ phẩm high-end giúp cô dâu tỏa sáng.",
+  "image": "assets/images/sp.jpg",
+  "isAdmin": true
+},
+{
+  "_id": {
+    "$oid": "696be038fc99fc4dec4d04c6"
+  },
+  "name": "Dàn Nhạc Giao Hưởng Tiệc Cưới",
+  "price": 10000000,
+  "category": "Music",
+  "description": "Ban nhạc 4 nhạc công chơi nhạc không lời sang trọng suốt buổi tiệc.",
+  "image": "assets/images/sp.jpg",
+  "isAdmin": true
+},
+{
+  "_id": {
+    "$oid": "696be049fc99fc4dec4d04c8"
+  },
+  "name": "Gói Hoa Cầm Tay Cô Dâu Cao Cấp",
+  "price": 2500000,
+  "category": "Decor",
+  "description": "Hoa linh lan và linh lan trắng nhập khẩu Hà Lan, thiết kế riêng theo váy cưới.",
+  "image": "assets/images/sp.jpg",
+  "isAdmin": true
+},
+{
+  "_id": {
+    "$oid": "696be061fc99fc4dec4d04ca"
+  },
+  "name": "Thiết Kế & In Ấn Thiệp Cưới Độc Quyền",
+  "price": 25000,
+  "category": "Service",
+  "description": "Thiết kế theo yêu cầu, chất liệu giấy mỹ thuật cao cấp và ép kim sang trọng.",
+  "image": "assets/images/sp.jpg",
+  "isAdmin": true
+},
+{
+  "_id": {
+    "$oid": "696be3a5fc99fc4dec4d04d0"
+  },
+  "name": "Cho thuê xe hoa Mercedes S450 Luxury",
+  "price": 5000000,
+  "category": "Service",
+  "description": "Xe hoa đời mới, bao gồm trang trí hoa tươi nghệ thuật và tài xế phục vụ suốt buổi lễ.",
+  "image": "assets/images/sp.jpg",
+  "isAdmin": true
+},
+{
+  "_id": {
+    "$oid": "696be3b6fc99fc4dec4d04d2"
+  },
+  "name": "Gói Quay Phim Phóng Sự Cưới (Highlight)",
+  "price": 8500000,
+  "category": "Photo",
+  "description": "Lưu lại những khoảnh khắc đắt giá nhất với clip highlight 3-5 phút, chất lượng 4K cực nét.",
+  "image": "assets/images/sp.jpg",
+  "isAdmin": true
+},
+{
+  "_id": {
+    "$oid": "6977cbf790b44ab6063f7e6b"
+  },
+  "name": "duc",
+  "price": 1,
+  "description": "1",
+  "category": "Decor",
+  "image": "1",
+  "createdAt": {
+    "$date": "2026-01-26T20:17:59.327Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-26T20:17:59.327Z"
+  },
+  "__v": 0
+}]

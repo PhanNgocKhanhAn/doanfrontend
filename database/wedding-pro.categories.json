@@ -1,0 +1,52 @@
+[{
+  "_id": {
+    "$oid": "6977cb68932dc34f392ec096"
+  },
+  "name": "Decor",
+  "description": "Dịch vụ trang trí sảnh tiệc, gia tiên và hoa tươi",
+  "updatedAt": {
+    "$date": "2026-01-26T20:26:35.601Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6977cb68932dc34f392ec097"
+  },
+  "name": "Photo",
+  "description": "Chụp ảnh pre-wedding, quay phim phóng sự cưới 4K"
+},
+{
+  "_id": {
+    "$oid": "6977cb68932dc34f392ec098"
+  },
+  "name": "Food",
+  "description": "Thực đơn tiệc cưới cao cấp Á-Âu"
+},
+{
+  "_id": {
+    "$oid": "6977cb68932dc34f392ec099"
+  },
+  "name": "Fashion",
+  "description": "Cho thuê váy cưới thiết kế và veston"
+},
+{
+  "_id": {
+    "$oid": "6977cb68932dc34f392ec09a"
+  },
+  "name": "Makeup",
+  "description": "Trang điểm cô dâu phong cách chuyên nghiệp"
+},
+{
+  "_id": {
+    "$oid": "6977cb68932dc34f392ec09b"
+  },
+  "name": "Music",
+  "description": "Ban nhạc, dàn nhạc giao hưởng và âm thanh ánh sáng"
+},
+{
+  "_id": {
+    "$oid": "6977cb68932dc34f392ec09c"
+  },
+  "name": "Service",
+  "description": "Dịch vụ xe hoa, in ấn thiệp cưới và các dịch vụ hỗ trợ khác"
+}]

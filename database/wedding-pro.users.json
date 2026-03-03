@@ -1,0 +1,50 @@
+[{
+  "_id": {
+    "$oid": "696b498c9407f003d6f67bf7"
+  },
+  "name": "Admin Wedding",
+  "email": "admin2@gmail.com",
+  "password": "$2a$10$kL21rZudnUBb48TjQLY6vuT21/qHawwFL6B6YtvAmhDsJ31cR.XOy",
+  "role": "user",
+  "createdAt": {
+    "$date": "2026-01-17T08:34:20.799Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-17T08:34:20.799Z"
+  },
+  "__v": 0,
+  "isAdmin": true
+},
+{
+  "_id": {
+    "$oid": "696be316fc99fc4dec4d04cd"
+  },
+  "name": "Nguyễn Văn Khánh",
+  "email": "khachhang1@gmail.com",
+  "password": "$2a$10$kL21rZudnUBb48TjQLY6vuT21/qHawwFL6B6YtvAmhDsJ31cR.XOy",
+  "role": "user",
+  "isAdmin": false,
+  "createdAt": {
+    "$date": "2026-01-18T09:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-18T09:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6977da7776b37187d166804b"
+  },
+  "name": "duc",
+  "email": "nguyentuantuna72@gmail.com",
+  "password": "$2a$10$xqvxgCdTJ8YVbpmmagEXWOV4zVzXE/vvasJblPoAm8hW4LyRqtQpW",
+  "isAdmin": false,
+  "createdAt": {
+    "$date": "2026-01-26T21:19:51.367Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-26T22:03:55.764Z"
+  },
+  "__v": 0
+}]
